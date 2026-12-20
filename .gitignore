@@ -1,0 +1,23 @@
+# Gradle / Kotlin / Build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.hprof
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+
+# Keystore & signing secrets (KHÔNG upload lên GitHub)
+*.jks
+*.keystore
+app/keystore/
+signing.properties
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
